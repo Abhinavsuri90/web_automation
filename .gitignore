@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+logs/
+screenshots/
+.pytest_cache/
+venv/
