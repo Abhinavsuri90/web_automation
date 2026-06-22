@@ -3,6 +3,6 @@ __pycache__/
 *$py.class
 .env
 logs/
-screenshots/
+# screenshots/
 .pytest_cache/
 venv/
